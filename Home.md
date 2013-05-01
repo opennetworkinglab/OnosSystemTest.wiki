@@ -2,7 +2,7 @@
 
 * Test Strategy: Systematic approach to End to end Test. Focusing  on in-house development projects -  ONOS,  Flowvisor, FOAM, Mininet, SDN-IP ant etc.  inter-operating with multi-vendor  switches and controllers. 
 * Test Coverage  Areas: Functionality, Stress, Scale,  HA,  resilience/longevity with negative triggers,  some end to end  performance measurements. 
-* Test Process: Testplan  Creation (also provide  test cases to Paxterra for automation), TP review,  manual test execution, automation, repeated script execution (regression testing).   
-* Result Tracking:  Document test results,  issues found and scale/performance measurements  in test results matrix
+* Test Process: Testplan  Creation (also provide  test cases to Paxterra  for automation using TestON), TP review,  manual test execution, automation, repeated script execution (regression testing).   
+* Result Tracking:  Document test results,  issues found and scale/performance measurements in OnLab Test Wiki
 
 
