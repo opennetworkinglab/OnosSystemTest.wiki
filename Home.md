@@ -6,3 +6,4 @@
 * Result Tracking:  Document test results,  issues found and scale/performance measurements in OnLab Test Wiki
 
 
+![Lab Topology](http://ubuntuone.com/2gWeup5eJ1QqbpkoC1JMDo)
