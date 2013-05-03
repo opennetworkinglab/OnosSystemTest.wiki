@@ -5,5 +5,3 @@
 * Test Process: Testplan  Creation (also provide  test cases to Paxterra  for automation using TestON), TP review,  manual test execution, automation, repeated script execution (regression testing).   
 * Result Tracking:  Document test results,  issues found and scale/performance measurements in OnLab Test Wiki
 
-
-![Lab Topology](http://ubuntuone.com/79wVQsENIznsBuTbwJ9OBv)
