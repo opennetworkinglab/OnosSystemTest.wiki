@@ -34,7 +34,6 @@ One VM that is capable of running ONOS and mininet.
 
 1.1 Check if Zookeeper has ‘Mode’ assigned to it   
 1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’ 
-
 1.3 Check if ONOS process is running and log is moving with no errors
 1.4 if step 1.3 returns false, restarts ONOS once
 1.5 Check if ONOS process is running and log is moving with no errors
