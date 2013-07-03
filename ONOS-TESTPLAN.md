@@ -41,8 +41,9 @@ Testcase 2. Measure Convergence Time.
         	2.2 Shut down ONOS, and drop keyspace
 2.3 Start ONOS, and point all switches at it
 2.4 Record time until ONOS rest call returns the correct number of switches and links
-Pass:   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
-Fail:    	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
+
+**Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
+**Fail:  **  	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
  
  
  
