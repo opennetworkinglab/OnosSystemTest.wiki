@@ -20,12 +20,13 @@ There are three main files that define a specific test in Test-ON:
 ### Test: OnosScale
       	This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
  
-**Pre-requisites: **      	
-        	As long as the components are pointed to the correct addresses, this test will start and verify everything by itself.
+**Pre-requisites: **  
+    	
+As long as the components are pointed to the correct addresses, this test will start and verify everything by itself.
  
 **Hardware requirements:**
 
-        	One VM that is capable of running ONOS and mininet.
+One VM that is capable of running ONOS and mininet.
  
 **Execution:**
 
