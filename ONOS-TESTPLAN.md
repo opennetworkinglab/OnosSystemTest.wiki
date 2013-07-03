@@ -41,6 +41,7 @@ One VM that is capable of running ONOS and mininet.
 1.5 Check if ONOS process is running and log is moving with no errors
 
 **Pass:**  Step 1.5 returns that ONOS is running
+
 **Fail:**  Step 1.5 returns that ONOS is not running or has errors
  
 **_Testcase 2. Measure Convergence Time._**
