@@ -57,6 +57,7 @@ One VM that is capable of running ONOS and mininet.
 2.4 Record time until ONOS rest call returns the correct number of switches and links
 
 **Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
+
 **Fail:  **  	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
  
  
@@ -96,11 +97,15 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 
 **Fail: **	Step 1.5 returns that ONOS is not running or has errors
  
-Testcase 2. Verify Topology.
-        	2.1 Bring up the links defined in the topology file.
-        	2.2 Check that MN switches are running
-Pass: 	All MN switches are running
-Fail:    	All MN switches are not running
+**_Testcase 2. Verify Topology._**
+
+2.1 Bring up the links defined in the topology file.
+
+2.2 Check that MN switches are running
+
+**Pass: **	All MN switches are running
+
+**Fail:**   All MN switches are not running
  
 Testcase 3. Add Flows.
         	3.1 Clear out all residual flows in ONOS
