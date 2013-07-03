@@ -30,7 +30,7 @@ One VM that is capable of running ONOS and mininet.
  
 **Execution:**
 
-Testcase 1. Verify Startup.
+**_Testcase 1. Verify Startup._**
 
 1.1 Check if Zookeeper has ‘Mode’ assigned to it 
    
