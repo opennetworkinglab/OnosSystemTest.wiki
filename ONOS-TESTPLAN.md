@@ -17,7 +17,7 @@ There are three main files that define a specific test in Test-ON:
 
 
  
-Test: OnosScale
+### Test: OnosScale
         	This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
  
 Pre-requisites:       	
