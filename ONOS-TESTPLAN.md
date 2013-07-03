@@ -58,7 +58,7 @@ One VM that is capable of running ONOS and mininet.
 
 **Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
 
-**Fail:  **  	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
+**Fail:**  	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
  
  
  
@@ -95,7 +95,7 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 
 **Pass:** 	Step 1.5 returns that ONOS is running
 
-**Fail: **	Step 1.5 returns that ONOS is not running or has errors
+**Fail:**	Step 1.5 returns that ONOS is not running or has errors
  
 **_Testcase 2. Verify Topology._**
 
@@ -103,21 +103,27 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 
 2.2 Check that MN switches are running
 
-**Pass: **	All MN switches are running
+**Pass:**	All MN switches are running
 
 **Fail:**   All MN switches are not running
  
-Testcase 3. Add Flows.
-        	3.1 Clear out all residual flows in ONOS
-        	3.2 Add flows as defined in topology file
-        	3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.
-Pass:	Previous flow check passes
-Fail:  	Not all flow tables are calculated or flows not pushed
+**_Testcase 3. Add Flows._**
+
+3.1 Clear out all residual flows in ONOS
+
+3.2 Add flows as defined in topology file
+
+3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.
+
+**Pass:**	Previous flow check passes
+**Fail:**  	Not all flow tables are calculated or flows not pushed
  
-Testcase 4. Ping Test.
-        	4.1 Ping along one flow
-Pass:	There are no packets lost
-Fail:    	There are packets lost
+_**Testcase 4. Ping Test.**_
+
+4.1 Ping along one flow
+
+**Pass:**	There are no packets lost
+**Fail: **  There are packets lost
  
 Testcase 5. Start Continuous Pings.
         	5.1 Start continuous pings on mininet hosts
