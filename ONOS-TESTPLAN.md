@@ -33,8 +33,8 @@ Testcase 1. Verify Startup.
         	1.3 Check if ONOS process is running and log is moving with no errors
 1.4 if step 1.3 returns false, restarts ONOS once
 1.5 Check if ONOS process is running and log is moving with no errors
-Pass:   Step 1.5 returns that ONOS is running
-Fail:    	Step 1.5 returns that ONOS is not running or has errors
+**Pass:**   Step 1.5 returns that ONOS is running
+**Fail:**    	Step 1.5 returns that ONOS is not running or has errors
  
 Testcase 2. Measure Convergence Time.
         	2.1 Point all mininet switches to no controller
