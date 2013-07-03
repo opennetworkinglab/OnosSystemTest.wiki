@@ -46,7 +46,7 @@ One VM that is capable of running ONOS and mininet.
 
 **Fail:**  Step 1.5 returns that ONOS is not running or has errors
  
-Testcase 2. Measure Convergence Time.
+**_Testcase 2. Measure Convergence Time._**
 
 2.1 Point all mininet switches to no controller
 
@@ -67,23 +67,34 @@ Testcase 2. Measure Convergence Time.
  
 
 ### Test: OnosPerf
-     	This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
+
+This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
  
-Pre-requisites:       	
-        	As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created.
+**Pre-requisites:** 
+
+As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created.
  
-Hardware requirements:
-        	Four to Eight interconnected VMs that are capable of running ONOS and mininet. This test defaults to having 6 physical switches in the core of the topology. For all software switches, the DPIDs must be changed in the parameter file.      	
+**Hardware requirements:**
+
+Four to Eight interconnected VMs that are capable of running ONOS and mininet. This test defaults to having 6 physical switches in the core of the topology. For all software switches, the DPIDs must be changed in the parameter file.      	
  
-Execution: 	
-Testcase 1. Verify Startup.
-        	1.1 Check if Zookeeper has ‘Mode’ assigned to it    
-        	1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’
-        	1.3 Check if ONOS process is running and log is moving with no errors
-        	1.4 if step 1.3 returns false, restarts ONOS once
-        	1.5 Check if ONOS process is running and log is moving with no errors
-Pass: 	Step 1.5 returns that ONOS is running
-Fail: 	Step 1.5 returns that ONOS is not running or has errors
+**Execution:** 
+	
+**_Testcase 1. Verify Startup._**
+
+1.1 Check if Zookeeper has ‘Mode’ assigned to it    
+
+1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’
+
+1.3 Check if ONOS process is running and log is moving with no errors
+
+1.4 if step 1.3 returns false, restarts ONOS once
+
+1.5 Check if ONOS process is running and log is moving with no errors
+
+**Pass:** 	Step 1.5 returns that ONOS is running
+
+**Fail: **	Step 1.5 returns that ONOS is not running or has errors
  
 Testcase 2. Verify Topology.
         	2.1 Bring up the links defined in the topology file.
