@@ -47,9 +47,13 @@ Testcase 1. Verify Startup.
 **Fail:**  Step 1.5 returns that ONOS is not running or has errors
  
 Testcase 2. Measure Convergence Time.
-        	2.1 Point all mininet switches to no controller
-        	2.2 Shut down ONOS, and drop keyspace
+
+2.1 Point all mininet switches to no controller
+
+2.2 Shut down ONOS, and drop keyspace
+
 2.3 Start ONOS, and point all switches at it
+
 2.4 Record time until ONOS rest call returns the correct number of switches and links
 
 **Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
