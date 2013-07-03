@@ -18,7 +18,7 @@ There are three main files that define a specific test in Test-ON:
 
  
 ### Test: OnosScale
-        	This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
+      	This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
  
 Pre-requisites:       	
         	As long as the components are pointed to the correct addresses, this test will start and verify everything by itself.
@@ -51,8 +51,8 @@ Fail:    	If ONOS does not converge, or the convergence time returned by 2.4 is 
 
  
 
-Test: OnosPerf
-        	This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
+### Test: OnosPerf
+     	This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
  
 Pre-requisites:       	
         	As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created.
@@ -112,7 +112,7 @@ Fail: 	Either some pings did not re-route, or the overall average re-route time 
 
 
 
-Test: OnosSanity4nodes
+### Test: OnosSanity4nodes
         	This test is designed to quickly test the basic functionality of ONOS in a 4 node cluster
  
 Pre-requisites:       	
@@ -179,8 +179,8 @@ Fail:  	A single ping fails 6 times
  
 
 
-Test: OnosCHO4nodes
-        	This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file
+### Test: OnosCHO4nodes
+      	This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file
  
 Pre-requisites:       	
         	FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running)
