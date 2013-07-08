@@ -17,7 +17,7 @@ There are three main files that define a specific test in Test-ON:
 
 
  
-### 1. Test: OnosScale
+###Test1: OnosScale
 This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
  
 **Pre-requisites:**
@@ -65,7 +65,7 @@ One VM that is capable of running ONOS and mininet.
 
  
 
-### Test: OnosPerf
+###Test2: OnosPerf
 
 This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
  
