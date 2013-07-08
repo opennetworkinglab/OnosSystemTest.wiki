@@ -114,6 +114,7 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.
 
 **Pass:**	Previous flow check passes
+
 **Fail:**  	Not all flow tables are calculated or flows not pushed
  
 _**Testcase 4. Ping Test.**_
@@ -121,6 +122,7 @@ _**Testcase 4. Ping Test.**_
 4.1 Ping along one flow
 
 **Pass:**	There are no packets lost
+
 **Fail: **  There are packets lost
  
 Testcase 5. Start Continuous Pings.
