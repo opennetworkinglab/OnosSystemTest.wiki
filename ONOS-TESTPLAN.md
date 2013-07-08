@@ -125,26 +125,36 @@ _**Testcase 4. Ping Test.**_
 
 **Fail: **  There are packets lost
  
-Testcase 5. Start Continuous Pings.
-        	5.1 Start continuous pings on mininet hosts
-        	5.2 Check if there are ping processes running on hosts
-Pass: 	There are ping processes running
-Fail:   	There are no ping processes running
+**_Testcase 5. Start Continuous Pings._**
+
+5.1 Start continuous pings on mininet hosts
+
+5.2 Check if there are ping processes running on hosts
+
+**Pass: **	There are ping processes running
+
+**Fail:**   	There are no ping processes running
  
-Testcase 6. Loop Link down/up.
-        	6.1 Bring link down and wait a pre-defined amount of time
-        	6.2 Bring link up and wait a pre-defined amount of time
-        	6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations
-        	6.4 Stop continuous pings on the mininet hosts
-Pass:	Ping processes are stopped
-Fail:  	Ping processes are not stopped
+**_Testcase 6. Loop Link down/up._**
+
+6.1 Bring link down and wait a pre-defined amount of time
+
+6.2 Bring link up and wait a pre-defined amount of time
+
+6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations
+
+6.4 Stop continuous pings on the mininet hosts
+
+**Pass:**	Ping processes are stopped
+
+**Fail:**  	Ping processes are not stopped
  
-Testcase 7. Process Ping Data.
-        	7.1 Copy ping logs to machine running the test
-        	7.2 Calculate re-reroute times for each ping from timestamps
-        	7.3 Calculate overall average re-route time from all the pings
-Pass:	All the pings re-routed and the overall average re-route time is less then target time
-Fail: 	Either some pings did not re-route, or the overall average re-route time is greater then the target time.
+**_Testcase 7. Process Ping Data_**.
+     	7.1 Copy ping logs to machine running the test
+       	7.2 Calculate re-reroute times for each ping from timestamps
+       	7.3 Calculate overall average re-route time from all the pings
+**Pass:**	All the pings re-routed and the overall average re-route time is less then target time
+**Fail:** 	Either some pings did not re-route, or the overall average re-route time is greater then the target time.
  
 
 
