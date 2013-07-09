@@ -132,13 +132,13 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 3.4.2 Ping hosts on opposite sides of the topology  
 3.4.3 If step 4.2 fails, wait 10 seconds, then restart step 4.2  
 **Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping  
-**Fail: **  	A single ping fails 6 times 
-**_Testcase 3.5. Add Nodes._**  
-3.5.1 Reconnect ONOS 2, 3, and 4 to all switches  
-3.5.2 Ping hosts on opposite sides of the topology  
-3.5.3 If step 5.2 fails, wait 10 seconds, then restart step 5.2  
-**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping 
-**Fail:** 	A single ping fails 6 times 
+**Fail:**  	A single ping fails 6 times     
+**_Testcase 3.5. Add Nodes._**   
+3.5.1 Reconnect ONOS 2, 3, and 4 to all switches   
+3.5.2 Ping hosts on opposite sides of the topology   
+3.5.3 If step 5.2 fails, wait 10 seconds, then restart step 5.2    
+**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping   
+**Fail:** 	A single ping fails 6 times   
  
 Testcase 6. Link Down.
         	6.1 Bring link down
