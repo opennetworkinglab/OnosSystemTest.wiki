@@ -50,8 +50,7 @@ As it stands, this test assumes that ONOS nodes are already running in the clust
 Four to Eight interconnected VMs that are capable of running ONOS and mininet. This test defaults to having 6 physical switches in the core of the topology. For all software switches, the DPIDs must be changed in the parameter file.      	
  
 **Execution:**   
-**_Testcase 2.1. Verify Startup._**
-
+**_Testcase 2.1. Verify Startup._**     
 2.1.1 Check if Zookeeper has ‘Mode’ assigned to it    
 2.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’     
 2.1.3 Check if ONOS process is running and log is moving with no errors    
@@ -60,55 +59,39 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 **Pass:** 	Step 1.5 returns that ONOS is running   
 **Fail:**	Step 1.5 returns that ONOS is not running or has errors
  
-**_Testcase 2.2. Verify Topology._**
+**_Testcase 2.2. Verify Topology._**    
 2.2.1 Bring up the links defined in the topology file.   
 2.2.2 Check that MN switches are running    
 **Pass:**	All MN switches are running    
 **Fail:**   All MN switches are not running 
  
 **_Testcase 2.3. Add Flows._**   
-2.3.1 Clear out all residual flows in ONOS     
-2.3.2 Add flows as defined in topology file    
-
-3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.
-
-**Pass:**	Previous flow check passes
-
-**Fail:**  	Not all flow tables are calculated or flows not pushed
+2.3.1 Clear out all residual flows in ONOS       
+2.3.2 Add flows as defined in topology file       
+2.3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.   
+**Pass:** Previous flow check passes    
+**Fail:** Not all flow tables are calculated or flows not pushed
  
-_**Testcase 4. Ping Test.**_
-
-4.1 Ping along one flow
-
-**Pass:**	There are no packets lost
-
-**Fail: **  There are packets lost
+_**Testcase 2.4. Ping Test.**_   
+2.4.1 Ping along one flow   
+**Pass:** There are no packet lost
+**Fail: ** There are packets lost
  
-**_Testcase 5. Start Continuous Pings._**
-
-5.1 Start continuous pings on mininet hosts
-
-5.2 Check if there are ping processes running on hosts
-
-**Pass: **	There are ping processes running
-
-**Fail:**   	There are no ping processes running
+**_Testcase 2.5. Start Continuous Pings._**   
+2.5.1 Start continuous pings on mininet hosts   
+2.5.2 Check if there are ping processes running on hosts   
+**Pass: ** There are ping processes running  
+**Fail:** There are no ping processes running   
  
-**_Testcase 6. Loop Link down/up._**
-
-6.1 Bring link down and wait a pre-defined amount of time
-
-6.2 Bring link up and wait a pre-defined amount of time
-
-6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations
-
-6.4 Stop continuous pings on the mininet hosts
-
+**_Testcase 2.6. Loop Link down/up._**   
+2.6.1 Bring link down and wait a pre-defined amount of time 
+2.6.2 Bring link up and wait a pre-defined amount of time 
+2.6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations  
+2.6.4 Stop continuous pings on the mininet hosts   
 **Pass:**	Ping processes are stopped
-
-**Fail:**  	Ping processes are not stopped
+**Fail:**  	Ping processes are not stopped   
  
-**_Testcase 7. Process Ping Data_**.
+**_Testcase 7. Process Ping Data_**. 
      	7.1 Copy ping logs to machine running the test
        	7.2 Calculate re-reroute times for each ping from timestamps
        	7.3 Calculate overall average re-route time from all the pings
