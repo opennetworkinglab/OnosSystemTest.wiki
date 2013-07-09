@@ -31,77 +31,43 @@ One VM that is capable of running ONOS and mininet.
 
 **Pass:**  Step 1.1.5 returns that ONOS is running       
 **Fail:**  Step 1.1.5 returns that ONOS is not running or has errors
+ 
+**_Testcase 1.2. Measure Convergence Time._**  
+1.2.1 Point all mininet switches to no controller  
+1.2.2 Shut down ONOS, and drop keyspace  
+1.2.3 Start ONOS, and point all switches at it  
+1.2.4 Record time until ONOS rest call returns the correct number of switches and links  
 
+**Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.    
+**Fail:**  If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time. 
 
- 
-
- 
-**_Testcase 2. Measure Convergence Time._**
-
-2.1 Point all mininet switches to no controller
-
-2.2 Shut down ONOS, and drop keyspace
-
-2.3 Start ONOS, and point all switches at it
-
-2.4 Record time until ONOS rest call returns the correct number of switches and links
-
-**Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.
-
-**Fail:**  	If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
- 
- 
- 
- 
- 
-
- 
-
-###Test2: OnosPerf
-
-This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster.
- 
-**Pre-requisites:** 
-
-As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created.
- 
-**Hardware requirements:**
-
+###Test2: OnosPerf 
+This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster. 
+**Pre-requisites:**  
+As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created. 
+**Hardware requirements:** 
 Four to Eight interconnected VMs that are capable of running ONOS and mininet. This test defaults to having 6 physical switches in the core of the topology. For all software switches, the DPIDs must be changed in the parameter file.      	
  
-**Execution:** 
-	
-**_Testcase 1. Verify Startup._**
+**Execution:**   
+**_Testcase 2.1. Verify Startup._**
 
-1.1 Check if Zookeeper has ‘Mode’ assigned to it    
-
-1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’
-
-1.3 Check if ONOS process is running and log is moving with no errors
-
-1.4 if step 1.3 returns false, restarts ONOS once
-
-1.5 Check if ONOS process is running and log is moving with no errors
-
-**Pass:** 	Step 1.5 returns that ONOS is running
-
+2.1.1 Check if Zookeeper has ‘Mode’ assigned to it    
+2.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’     
+2.1.3 Check if ONOS process is running and log is moving with no errors    
+2.1.4 if step 1.3 returns false, restarts ONOS once    
+2.1.5 Check if ONOS process is running and log is moving with no errors       
+**Pass:** 	Step 1.5 returns that ONOS is running   
 **Fail:**	Step 1.5 returns that ONOS is not running or has errors
  
-**_Testcase 2. Verify Topology._**
-
-2.1 Bring up the links defined in the topology file.
-
-2.2 Check that MN switches are running
-
-**Pass:**	All MN switches are running
-
-**Fail:**   All MN switches are not running
+**_Testcase 2.2. Verify Topology._**
+2.2.1 Bring up the links defined in the topology file.   
+2.2.2 Check that MN switches are running    
+**Pass:**	All MN switches are running    
+**Fail:**   All MN switches are not running 
  
-**_Testcase 3. Add Flows._**
-
-3.1 Clear out all residual flows in ONOS
-
-3.2 Add flows as defined in topology file
+**_Testcase 2.3. Add Flows._**   
+2.3.1 Clear out all residual flows in ONOS     
+2.3.2 Add flows as defined in topology file    
 
 3.3 Check up to 10 times if all the flows have been both calculated, and flow tables updated.
 
