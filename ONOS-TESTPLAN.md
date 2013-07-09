@@ -98,48 +98,47 @@ _**Testcase 2.4. Ping Test.**_
 **Pass:**  All the pings re-routed and the overall average re-route time is less then target time  
 **Fail:** Either some pings did not re-route, or the overall average re-route time is greater then the target time.   
 
-### Test3: OnosSanity4nodes  
+### Test3: OnosSanity4nodes   
 This test is designed to sanity test the basic functionality of ONOS in a 4 node cluster  
 Pre-requisites:       	
 FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running) 
- 
-**Hardware requirements:**
-4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine). 
-**Execution: **	
+   
+**Hardware requirements:** 
+4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine).     
+**Execution:**	 
 **_Testcase 3.1. Verify Startup._**  
 3.1.1 Check if Zookeeper has ‘Mode’ assigned to it    
 3.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’ 
 3.1.3 Check if ONOS process is running and log is moving with no errors 
-3.1.4 if step 1.3 returns false, restarts ONOS once 
-3.1.5 Check if ONOS process is running and log is moving with no errors 
-**Pass:**	Step 1.5 returns that ONOS is running 
-**Fail: ** 	Step 1.5 returns that ONOS is not running or has errors 
+3.1.4 if step 1.3 returns false, restarts ONOS once     
+3.1.5 Check if ONOS process is running and log is moving with no errors    
+**Pass:**	Step 1.5 returns that ONOS is running        
+**Fail:** 	Step 1.5 returns that ONOS is not running or has errors   
  
-**_Testcase 3.2. Ping Test._** 
-3.2.1 Ping a single MN host to be certain MN was created  
-3.2.2 Add ONOS controllers to MN switches. A single controller is added first to be the master, then rest are assigned.  
-**Pass:**	MN host successfully pinged  
-**Fail:**    	MN host unreachable 
-**_Testcase 3.3 Add Flows. _**  
-3.1 Clear out all residual flows in ONOS 
-3.2 Add flows as defined in topology file 
-3.3 Check up to 6 times if all the flows have been both calculated, and flow tables updated.  
-**Pass:**	Previous flow check passes; return time taken for flows to add and pass flow check  
-**Fail:**  	Not all flow tables are calculated or flows not pushed  
+**_Testcase 3.2. Ping Test._**  
+3.2.1 Ping a single MN host to be certain MN was created   
+3.2.2 Add ONOS controllers to MN switches. A single controller is added first to be the master, then rest are assigned.   
+**Pass:**	MN host successfully pinged   
+**Fail:**    	MN host unreachable  
+**_Testcase 3.3 Add Flows._**   
+3.3.1 Clear out all residual flows in ONOS  
+3.3.2 Add flows as defined in topology file 
+3.3.3 Check up to 6 times if all the flows have been both calculated, and flow tables updated.   
+**Pass:**	Previous flow check passes; return time taken for flows to add and pass flow check   
+**Fail:**  	Not all flow tables are calculated or flows not pushed   
  
-**_Testcase 3.4. Node Failure._**
-4.1 Disconnect ONOS 2, 3, and 4 from all switches 
-4.2 Ping hosts on opposite sides of the topology 
-4.3 If step 4.2 fails, wait 10 seconds, then restart step 4.2 
-**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping 
-**Fail: **  	A single ping fails 6 times
- 
+**_Testcase 3.4. Node Failure._**  
+3.4.1 Disconnect ONOS 2, 3, and 4 from all switches  
+3.4.2 Ping hosts on opposite sides of the topology  
+3.4.3 If step 4.2 fails, wait 10 seconds, then restart step 4.2  
+**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping  
+**Fail: **  	A single ping fails 6 times 
 **_Testcase 3.5. Add Nodes._**  
 3.5.1 Reconnect ONOS 2, 3, and 4 to all switches  
 3.5.2 Ping hosts on opposite sides of the topology  
 3.5.3 If step 5.2 fails, wait 10 seconds, then restart step 5.2  
 **Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping 
-**Fail:** 	A single ping fails 6 times
+**Fail:** 	A single ping fails 6 times 
  
 Testcase 6. Link Down.
         	6.1 Bring link down
