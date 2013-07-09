@@ -42,7 +42,7 @@ One VM that is capable of running ONOS and mininet.
 **Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.    
 **Fail:**  If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time. 
 
-###Test2: OnosPerf 
+###TEST 2: OnosPerf 
 This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster. 
 **Pre-requisites:**  
 As it stands, this test assumes that ONOS nodes are already running in the cluster and the topology is already created. 
@@ -98,7 +98,7 @@ _**Testcase 2.4. Ping Test.**_
 **Pass:**  All the pings re-routed and the overall average re-route time is less then target time  
 **Fail:** Either some pings did not re-route, or the overall average re-route time is greater then the target time.   
 
-### Test3: OnosSanity4nodes   
+### TEST 3: OnosSanity4nodes   
 This test is designed to sanity test the basic functionality of ONOS in a 4 node cluster  
 Pre-requisites:       	
 FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running) 
@@ -149,7 +149,7 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping
 **Fail:** 	A single ping fails 6 times  
 
-**_Testcase 7. Link Up._**       
+**_Testcase 3.7. Link Up._**       
 3.7.1 Bring link up    
 3.7.2 Ping hosts on opposite sides of the topology   
 3.7.3 If step 7.2 fails, wait 10 seconds, then restart step 7.2   
