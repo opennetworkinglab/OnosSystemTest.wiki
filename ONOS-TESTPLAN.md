@@ -63,7 +63,7 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
 2.2.1 Bring up the links defined in the topology file.   
 2.2.2 Check that MN switches are running    
 **Pass:**	All MN switches are running    
-**Fail:**   All MN switches are not running 
+**Fail:**       Not all  MN switches are running 
  
 **_Testcase 2.3. Add Flows._**   
 2.3.1 Clear out all residual flows in ONOS       
@@ -74,21 +74,21 @@ Four to Eight interconnected VMs that are capable of running ONOS and mininet. T
  
 _**Testcase 2.4. Ping Test.**_   
 2.4.1 Ping along one flow   
-**Pass:** There are no packet lost
-**Fail: ** There are packets lost
+**Pass:** There are no packet lost    
+**Fail:** There are packets lost
  
 **_Testcase 2.5. Start Continuous Pings._**   
 2.5.1 Start continuous pings on mininet hosts   
 2.5.2 Check if there are ping processes running on hosts   
-**Pass: ** There are ping processes running  
+**Pass:** There are ping processes running  
 **Fail:** There are no ping processes running   
  
 **_Testcase 2.6. Loop Link down/up._**   
-2.6.1 Bring link down and wait a pre-defined amount of time 
-2.6.2 Bring link up and wait a pre-defined amount of time 
-2.6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations  
-2.6.4 Stop continuous pings on the mininet hosts   
-**Pass:**	Ping processes are stopped
+2.6.1 Bring link down and wait a pre-defined amount of time   
+2.6.2 Bring link up and wait a pre-defined amount of time   
+2.6.3 Repeat steps 6.1 and 6.2 for a defined number of iterations    
+2.6.4 Stop continuous pings on the mininet hosts    
+**Pass:**	Ping processes are stopped  
 **Fail:**  	Ping processes are not stopped   
  
 **_Testcase 7. Process Ping Data_**. 
