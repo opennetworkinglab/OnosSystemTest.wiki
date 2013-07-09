@@ -21,7 +21,7 @@ There are three main files that define a specific test in Test-ON:
  1.1.4 if step 1.3 returns false, restarts ONOS once    
  1.1.5 Check if ONOS process is running and log is moving with no errors  
 
-**Pass:**  Step 1.1.5 returns that ONOS is running
+**Pass:**  Step 1.1.5 returns that ONOS is running       
 **Fail:**  Step 1.1.5 returns that ONOS is not running or has errors
 
 
