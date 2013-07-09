@@ -162,14 +162,15 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
  =========================================================
 
 
-### Test: OnosCHO4nodes
-      	This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file
+### TEST 4 : OnosCHO4nodes
+
+**CHO - Coninuous Hours of Operations.** This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file.
  
-Pre-requisites:       	
-        	FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running)
+**Pre-requisites:**       	
+FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running)
  
-Hardware requirements:
-        	4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine).
+**Hardware requirements:**   
+4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine).
  
 Execution: 	
 Testcase 1. Verify Startup.
