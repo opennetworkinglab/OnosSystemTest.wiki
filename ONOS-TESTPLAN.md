@@ -12,9 +12,17 @@ There are three main files that define a specific test in Test-ON:
         	This file stores all of the variables that the test will call upon to run the test such as which test-cases to run. This lets you tweak wait times and other values to tune the test to your needs all in one file.
  
 - Python file ( .py )
-        	This is where all of the test-cases are written. It calls upon functions implemented in the respective drivers to create a progression of events that produces some sort of pass/fail outcome.
+        	This is where all of the test-cases are written. It calls upon functions implemented in the respective drivers to create a progression of events that produces some sort of pass/fail outcome.    
+###TEST 1: OnosScale   
+This test tests the time it takes for an ONOS node to converge. It uses rest calls to ONOS to compare the number of switches and links ONOS sees to the actual number. Once these two numbers are the same, it assumes that ONOS is converged.
+ 
+**Pre-requisites:**   
+As long as the components are pointed to the correct addresses, this test will start and verify everything by itself.   
+ **Hardware requirements:**   
+One VM that is capable of running ONOS and mininet.    
+**Execution:**   
 
-**_1. Testcase 1.1. Verify Startup._**
+**_Testcase 1.1. Verify Startup._**       
 1.1.1 Check if Zookeeper has ‘Mode’ assigned to it   
 1.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal  
  1.1.3 Check if ONOS process is running and log is moving with no error   
