@@ -91,16 +91,12 @@ _**Testcase 2.4. Ping Test.**_
 **Pass:**	Ping processes are stopped  
 **Fail:**  	Ping processes are not stopped   
  
-**_Testcase 7. Process Ping Data_**. 
-     	7.1 Copy ping logs to machine running the test
-       	7.2 Calculate re-reroute times for each ping from timestamps
-       	7.3 Calculate overall average re-route time from all the pings
-**Pass:**	All the pings re-routed and the overall average re-route time is less then target time
-**Fail:** 	Either some pings did not re-route, or the overall average re-route time is greater then the target time.
- 
-
-
-
+**_Testcase 2.7. Process Ping Data_**.   
+2.7.1 Copy ping logs to machine running the test   
+2.7.2 Calculate re-reroute times for each ping from timestamps   
+2.7.3 Calculate overall average re-route time from all the pings   
+**Pass:**  All the pings re-routed and the overall average re-route time is less then target time  
+**Fail:** Either some pings did not re-route, or the overall average re-route time is greater then the target time.   
 ### Test: OnosSanity4nodes
         	This test is designed to quickly test the basic functionality of ONOS in a 4 node cluster
  
