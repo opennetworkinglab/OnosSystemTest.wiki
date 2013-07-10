@@ -164,7 +164,7 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 
 ### TEST 4 : OnosCHO4nodes
 
-**CHO - Coninuous Hours of Operations.** This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file.
+**CHO - Continuous Hours of Operations.** This test will use the same modules as the OnosSanity4nodes test, but will loop through cases 4, 5, 6, and 7 as many times as they are listed in the Params file.
  
 **Pre-requisites:**       	
 FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp directory on the machine the ONOS instance which you add flows on is running)
@@ -172,9 +172,9 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Hardware requirements:**   
 4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine).
  
-**Execution: **   
+**Execution:**   
 	
-Testcase 4.1. Verify Startup.  
+**_Testcase 4.1. Verify Startup._**  
 4.1.1 Check if Zookeeper has ‘Mode’ assigned to it    
 4.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’  
 4.1.3 Check if ONOS process is running and log is moving with no errors    
