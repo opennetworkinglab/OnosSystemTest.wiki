@@ -172,15 +172,16 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Hardware requirements:**   
 4 ONOS VMs properly configured to run as a cluster and a single VM capable of running mininet (Mininet machine may also be an ONOS machine).
  
-Execution: 	
-Testcase 1. Verify Startup.
-        	1.1 Check if Zookeeper has ‘Mode’ assigned to it    
-        	1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’
-        	1.3 Check if ONOS process is running and log is moving with no errors
-        	1.4 if step 1.3 returns false, restarts ONOS once
-        	1.5 Check if ONOS process is running and log is moving with no errors
-Pass: 	Step 1.5 returns that ONOS is running
-Fail: 	Step 1.5 returns that ONOS is not running or has errors
+**Execution: **   
+	
+Testcase 4.1. Verify Startup.  
+4.1.1 Check if Zookeeper has ‘Mode’ assigned to it    
+4.1.2 Check if Cassandra status returns ‘Up’ and ‘Normal’  
+4.1.3 Check if ONOS process is running and log is moving with no errors    
+4.1.4 if step 1.3 returns false, restarts ONOS once    
+4.1.5 Check if ONOS process is running and log is moving with no errors   
+**Pass:** 	Step 1.5 returns that ONOS is running    
+**Fail:** 	Step 1.5 returns that ONOS is not running or has errors    
  
 Testcase 2. Ping Test.
         	2.1 Ping a single MN host to be certain MN was created
