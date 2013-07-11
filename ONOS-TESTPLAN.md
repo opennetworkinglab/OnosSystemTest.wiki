@@ -196,8 +196,7 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Pass:** 	Previous flow check passes; return time taken for flows to add and pass flow check   
 **Fail:** 	Not all flow tables are calculated or flows not pushed   
  
-Begin looping the following test cases by listing them multiple times in the Params file under test cases (i.e <testcases>1,2,3,4,5,6,7,4,5,6,7,4,5,6,7 … 4,5,6,7</testcases>
-The reason why it was chosen to loop in this manner is so each case can still return its own Pass/Fail result.
+**_Begin looping the following test cases by listing them multiple times in the Params file under test cases (i.e <testcases>1,2,3,4,5,6,7,4,5,6,7,4,5,6,7 … 4,5,6,7</testcases>.  The reason why it was chosen to loop in this manner is so each case can still return its own Pass/Fail result._**
  
 Testcase 4. Kill ONOS nodes.
         	4.1 Disconnect ONOS 2, 3, and 4 from all switches
