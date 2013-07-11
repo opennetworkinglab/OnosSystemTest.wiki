@@ -146,7 +146,7 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 3.6.1 Bring link down    
 3.6.2 Ping hosts on opposite sides of the topology    
 3.6.3 If step 6.2 fails, wait 10 seconds, then restart step 6.2    
-**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping
+**Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping 
 **Fail:** 	A single ping fails 6 times  
 
 **_Testcase 3.7. Link Up._**       
@@ -183,18 +183,18 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Pass:** 	Step 1.5 returns that ONOS is running    
 **Fail:** 	Step 1.5 returns that ONOS is not running or has errors    
  
-Testcase 2. Ping Test.
-        	2.1 Ping a single MN host to be certain MN was created
-        	2.2 Add ONOS controllers to MN switches. A single controller is added first to be the master, then rest are assigned.
-Pass:	MN host successfully pinged
-Fail: 	MN host unreachable
+**_Testcase 4.2. Ping Test._**    
+4.2.1 Ping a single MiniNet host to be certain MN was created     
+4.2.2 Add ONOS controllers to MN switches. A single controller is added first to be the master, then rest are assigned.    
+**Pass:**	MN host successfully pinged   
+**Fail**: 	MN host unreachable      
  
-Testcase 3. Add Flows.
-        	3.1 Clear out all residual flows in ONOS
-        	3.2 Add flows as defined in topology file
-3.3 Check up to 6 times if all the flows have been both calculated, and flow tables updated.
-Pass: 	Previous flow check passes; return time taken for flows to add and pass flow check
-Fail: 	Not all flow tables are calculated or flows not pushed
+**_Testcase 4.3. Add Flows._**   
+3.1 Clear out all residual flows in ONOS   
+3.2 Add flows as defined in topology file   
+3.3 Check up to 6 times if all the flows have been both calculated, and flow tables updated.     
+**Pass:** 	Previous flow check passes; return time taken for flows to add and pass flow check   
+**Fail:** 	Not all flow tables are calculated or flows not pushed   
  
 Begin looping the following test cases by listing them multiple times in the Params file under test cases (i.e <testcases>1,2,3,4,5,6,7,4,5,6,7,4,5,6,7 … 4,5,6,7</testcases>
 The reason why it was chosen to loop in this manner is so each case can still return its own Pass/Fail result.
