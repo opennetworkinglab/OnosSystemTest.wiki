@@ -198,31 +198,31 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
  
 **_Begin looping the following test cases by listing them multiple times in the Params file under test cases (i.e <testcases>1,2,3,4,5,6,7,4,5,6,7,4,5,6,7 … 4,5,6,7</testcases>.  The reason why it was chosen to loop in this manner is so each case can still return its own Pass/Fail result._**
  
-Testcase 4. Kill ONOS nodes.
-        	4.1 Disconnect ONOS 2, 3, and 4 from all switches
-        	4.2 Ping hosts on opposite sides of the topology
-4.3 If step 4.2 fails, wait 10 seconds, then restart step 4.2
-Pass:	All 10 pings successfully complete sequentially; return time taken to successfully ping
-Fail: 	A single ping fails 6 times
+**_Testcase 4.4. Kill ONOS nodes._**    
+4.4.1 Disconnect ONOS 2, 3, and 4 from all switches  
+4.4.2 Ping hosts on opposite sides of the topology    
+4.4.3 If step 4.2 fails, wait 10 seconds, then restart step 4.2   
+**Pass:**	All 10 pings successfully complete sequentially; return time taken to successfully ping   
+**Fail:** 	A single ping fails 6 times    
  
-Testcase 5. Add ONOS nodes.
-        	5.1 Reconnect ONOS 2, 3, and 4 to all switches
-        	5.2 Ping hosts on opposite sides of the topology
-5.3 If step 5.2 fails, wait 10 seconds, then restart step 5.2
-Pass:	All 10 pings successfully complete sequentially; return time taken to successfully ping
-Fail: 	A single ping fails 6 times
+**_Testcase 4.5. Add ONOS nodes_**.  
+5.1 Reconnect ONOS 2, 3, and 4 to all switches   
+5.2 Ping hosts on opposite sides of the topology    
+5.3 If step 5.2 fails, wait 10 seconds, then restart step 5.2     
+**Pass:**	All 10 pings successfully complete sequentially; return time taken to successfully ping   
+**Fail:** 	A single ping fails 6 times    
  
-Testcase 6. Link Down.
-        	6.1 Bring link down
-        	6.2 Ping hosts on opposite sides of the topology
-6.3 If step 6.2 fails, wait 10 seconds, then restart step 6.2
-Pass:	All 10 pings successfully complete sequentially; return time taken to successfully ping
-Fail: 	A single ping fails 6 times
+_**Testcase 4.6. Link Down.**_
+6.1 Bring link down   
+6.2 Ping hosts on opposite sides of the topology    
+6.3 If step 6.2 fails, wait 10 seconds, then restart step 6.2   
+**Pass:**	All 10 pings successfully complete sequentially; return time taken to successfully ping   
+**Fail:** 	A single ping fails 6 times    
  
  
-Testcase 7. Link Up.
-7.1 Bring link up
-        	7.2 Ping hosts on opposite sides of the topology
-7.3 If step 7.2 fails, wait 10 seconds, then restart step 7.2
-Pass:	All 10 pings successfully complete sequentially; return time taken to successfully ping
-Fail:  	A single ping fails 6 times
+**_Testcase 4.7. Link Up_**.    
+4.7.1 Bring link up   
+4.7.2 Ping hosts on opposite sides of the topology   
+4.7.3 If step 7.2 fails, wait 10 seconds, then restart step 7.2   
+**Pass:**	All 10 pings successfully complete sequentially; return time taken to successfully ping    
+**Fail:**  	A single ping fails 6 times   
