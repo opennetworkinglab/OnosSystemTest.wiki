@@ -36,11 +36,29 @@ One VM that is capable of running ONOS and mininet.
 **_Testcase 1.2. Measure Convergence Time._**  
 1.2.1 Point all mininet switches to no controller  
 1.2.2 Shut down ONOS, and drop keyspace  
-1.2.3 Start ONOS, and point all switches at it  
+1.2.3 Start ONOS, and point all switches at a single ONOS node
 1.2.4 Record time until ONOS rest call returns the correct number of switches and links  
 
 **Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.    
 **Fail:**  If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time. 
+
+**_Testcase 1.3. Measure Convergence Time._**  
+1.3.1 Point all mininet switches to no controller  
+1.3.2 Shut down ONOS, and drop keyspace  
+1.3.3 Start ONOS, and point all switches to all ONOS nodes
+1.3.4 Record time until ONOS rest call returns the correct number of switches and links  
+
+**Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.    
+**Fail:**  If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
+
+**_Testcase 1.4. Measure Convergence Time._**  
+1.4.1 Point all mininet switches to no controller  
+1.4.2 Shut down ONOS, and drop keyspace  
+1.4.3 Start ONOS, and point all switches one of the ONOS nodes, evenly distributing them
+1.4.4 Record time until ONOS rest call returns the correct number of switches and links  
+
+**Pass:**   If ONOS converges, and the convergence time returned by 2.4 is less then the supplied target time.    
+**Fail:**  If ONOS does not converge, or the convergence time returned by 2.4 is greater then target time.
 
 ###TEST 2: OnosPerf 
 This test is designed to retrieve ONOS black box performance numbers. It will mainly focus on flow re-route times in a multi-node ONOS cluster. 
