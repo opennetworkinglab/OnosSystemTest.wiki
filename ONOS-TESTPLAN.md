@@ -33,7 +33,7 @@ One VM that is capable of running ONOS and mininet.
 **Pass:**  Step 1.1.5 returns that ONOS is running       
 **Fail:**  Step 1.1.5 returns that ONOS is not running or has errors
  
-**_Testcase 1.2. Measure Convergence Time._**  
+**_Testcase 1.2. Measure Convergence Time. Single ONOS node attached to all switches_**  
 1.2.1 Point all mininet switches to no controller  
 1.2.2 Shut down ONOS, and drop keyspace  
 1.2.3 Start ONOS, and point all switches at a single ONOS node      
@@ -42,7 +42,7 @@ One VM that is capable of running ONOS and mininet.
 **Pass:**   If ONOS converges, and the convergence time returned by 1.2.4 is less then the supplied target time.    
 **Fail:**  If ONOS does not converge, or the convergence time returned by 1.2.4 is greater then target time. 
 
-**_Testcase 1.3. Measure Convergence Time._**  
+**_Testcase 1.3. Measure Convergence Time. All switches connected to all onos nodes_**  
 1.3.1 Point all mininet switches to no controller  
 1.3.2 Shut down ONOS, and drop keyspace  
 1.3.3 Start ONOS, and point all switches to all ONOS nodes      
@@ -51,7 +51,7 @@ One VM that is capable of running ONOS and mininet.
 **Pass:**   If ONOS converges, and the convergence time returned by 1.3.4 is less then the supplied target time.    
 **Fail:**  If ONOS does not converge, or the convergence time returned by 1.3.4 is greater then target time.  
  
-**_Testcase 1.4. Measure Convergence Time._**  
+**_Testcase 1.4. Measure Convergence Time. Switches are evenly distributed to all ONOS nodes_**  
 1.4.1 Point all mininet switches to no controller  
 1.4.2 Shut down ONOS, and drop keyspace  
 1.4.3 Start ONOS, and point all switches one of the ONOS nodes, evenly distributing them      
