@@ -1,1 +1,1 @@
-![Lab Topology](http://ubuntuone.com/2y2HXsxpAXWHjUhFb6ZVY3)
+![Lab Topology](http://ubuntuone.com/5waCbr6eC7nOc7jhvHzj4u)
