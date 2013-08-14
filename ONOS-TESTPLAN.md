@@ -174,6 +174,14 @@ FLOWDEF file placed on TestON VM (This file will be copied over to the /tmp dire
 **Pass:** 	All 10 pings successfully complete sequentially; return time taken to successfully ping   
 **Fail:**  	A single ping fails 6 times   
  
+**_Testcase 3.21. Test Device Discovery Function in ONOS_**
+This test is to be run after 3.2 - where switches are assigned with controllers
+3.21.1 Test to see if h1 is discovered by ONOS
+3.21.2 remove (yank function) s1-eth1, which the interface on s1 connected to h1, check to be sure, it disappear from ONOS
+3.21.3 plug s1-eth1 to s6 and check h1 is discovered by ONOS
+3.21.4 yank s1-eth1 from s6 and plug it back to h1 and check ONOS discovered it.
+** Pass **   when all above steps pass
+** Fail **   when any of above steps fails
  
  
 
