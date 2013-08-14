@@ -1,4 +1,4 @@
-##  ONLabTest Wiki Under Construction
+##  ONLabTest Wiki 
 
 * Test Strategy: Systematic approach to End to end Test. Focusing  on in-house development projects -  ONOS,  Flowvisor, NetVisor,  Mininet, SDN-IP and etc.  inter-operating with multi-vendor  switches and controllers. 
 * Test Coverage  Areas: Functionality, Stress, Scale,  HA,  resilience/longevity with negative triggers,  some end to end  performance measurements. 
