@@ -28,9 +28,12 @@ Clone the TestON from https://github.com/OPENNETWORKINGLAB/ONLabTest.git
 Please configure mail server details before going to start working with TestON
    * Open core/utilities.py file inside TestON Framework
    * Check  def send_mail(self) and configure the mail server and your credentials as mention below:
-    233:   msg['From'] = 'user@mailserver.com'
-    250:   smtp = smtplib.SMTP('Hostname/IP')
-    252:   smtp.login('user@mailserver.com','password')
+
+> 233:   msg['From'] = 'user@mailserver.com'
+
+>250:   smtp = smtplib.SMTP('Hostname/IP')
+
+>252:   smtp.login('user@mailserver.com','password')
 
 Start the teston command-line by running the cli.py from the TestON/bin directory.
 
@@ -63,9 +66,10 @@ Follow the link to download the latest TestON package - https://github.com/Paxte
 Please configure mail server details before going to start working with TestON
    * Open core\utilities.py file inside TestON Framework
    * Check  def send_mail(self) and configure the mail server and your credentials as mention below:
-    233:   msg['From'] = 'user@mailserver.com'
-    250:   smtp = smtplib.SMTP('Hostname/IP')
-    252:   smtp.login('user@mailserver.com','password')
+
+     '233:   msg['From'] = 'user@mailserver.com'
+     250:   smtp = smtplib.SMTP('Hostname/IP')
+     252:   smtp.login('user@mailserver.com','password')'
 
 **Setting environment variable :**
 System Properties--> Environment Variables, create new Variable under 'System Variables' with name: Python and value: C:\Python27
