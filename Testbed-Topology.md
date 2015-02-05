@@ -1,1 +1,0 @@
-![Lab Topology](http://ubuntuone.com/5GqqOupRSlfdwu80wmogSf)
