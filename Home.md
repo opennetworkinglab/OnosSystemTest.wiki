@@ -7,4 +7,7 @@
 
 [Getting Started] ( https://github.com/OPENNETWORKINGLAB/ONLabTest/wiki/Getting-Started )
 
+[How to write a TestOn test](https://github.com/opennetworkinglab/ONLabTest/wiki/How-to-write-a-TestOn-test)
+
 [ONOS Automated Test Plan] (https://github.com/OPENNETWORKINGLAB/ONLabTest/wiki/ONOS-TESTPLAN)
+
