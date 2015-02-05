@@ -51,3 +51,5 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 
      openflow@ETH-Tutorial:~/TestON/bin$ ./cli.py
      teston>run Topology example 1 mail paxweb@paxterrasolutions.com
+
+Check out the [how to write a TestOn test](https://github.com/opennetworkinglab/ONLabTest/wiki/How-to-write-a-TestOn-test) to learn more about TestOn
