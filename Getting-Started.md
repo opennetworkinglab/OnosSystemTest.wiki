@@ -19,7 +19,6 @@ Install python package configObj. It can be installed by following either of the
      python setup.py install
 
 
-
 **Note:**  pox and mininet components must be installed for the drivers to work.
 It is recommended that you have a openflow Virtual Machine installed as it is easier.
 
@@ -52,41 +51,6 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 
      openflow@ETH-Tutorial:~/TestON/bin$ ./cli.py
      teston>run Topology example 1 mail paxweb@paxterrasolutions.com
-
-###Configuring Windows to run TestON :
-
-**Requirements:**
-1)Windows XP SP2 or later releases
-2)python 2.7.6
-
-Install python package configObj. If TestON is placed in D: drive, then the installation command to be run under the path - D:\TestON\lib\configObj-4.7.2 is python setup.py install
-
-Follow the link to download the latest TestON package - https://github.com/Paxterra/TestON/archive/TestON-2.0.0.zip
-
-Please configure mail server details before going to start working with TestON
-   * Open core\utilities.py file inside TestON Framework
-   * Check  def send_mail(self) and configure the mail server and your credentials as mention below:
-
-     '233:   msg['From'] = 'user@mailserver.com'
-     250:   smtp = smtplib.SMTP('Hostname/IP')
-     252:   smtp.login('user@mailserver.com','password')'
-
-**Setting environment variable :**
-System Properties--> Environment Variables, create new Variable under 'System Variables' with name: Python and value: C:\Python27
-
-Start the teston command-line by running the cli.py in bin directory.
-
-Finally, launch the test from the teston command-line.
-
-Get full details about the CLI in [TestON Interactive CLI](https://github.com/Paxterra/TestON/wiki/TestON-Interactive-CLI)
-
-D:\TestON\bin\ python cli.py
-
-_teston>run PoxTest logdir D:\ mail paxweb@paxterrasolutions.com_
-
-or simply
-
-_teston>run Test_Name
 
 ## Write a TestON test:
 
