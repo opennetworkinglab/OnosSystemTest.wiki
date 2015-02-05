@@ -58,13 +58,13 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 
 2.) Mininet - Some driver functions rely on a modified version of Mininet. These functions are noted in the mininet driver file. To checkout this branch from your Mininet folder:
 
-    $ git remote add jhall11 [https://github.com/jhall11/mininet.git](https://github.com/jhall11/mininet.git)
+    > $ git remote add jhall11 [https://github.com/jhall11/mininet.git](https://github.com/jhall11/mininet.git)
 
-    $ git fetch jhall11
+    > $ git fetch jhall11
 
-    $ git checkout -b dynamic_topo remotes/jhall11/dynamic_topo
+    > $ git checkout -b dynamic_topo remotes/jhall11/dynamic_topo
 
-    $ git pull
+    > $ git pull
 
 **Note:**You may need to run 'sudo make develop' if your mnexec.c file changed when switching branches.
 
