@@ -1,4 +1,4 @@
-TestON could be run on Linux as well as Windows platform
+TestON could be run on Linux platform
 
 ###Configuring Linux to run TestON :
 
