@@ -82,13 +82,13 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 
 5.) Linc-OE - Some testcases use this to emulate optical devices
 
-    Requirements:
+Requirements:
 
         * Erlang R15B, R16B, R17 - if possible please use R17
 
-        * libpcap-dev package if eth interfaces will be used
+        * libpcap-dev package if eth interfaces will be used   
 
-    Building and Running:
+Building and Running:
 
 
     $ git clone https://github.com/shivarammysore/LINC-Switch.git
