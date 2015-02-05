@@ -84,9 +84,9 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 
 Requirements:
 
-        * Erlang R15B, R16B, R17 - if possible please use R17
+* Erlang R15B, R16B, R17 - if possible please use R17
 
-        * libpcap-dev package if eth interfaces will be used   
+* libpcap-dev package if eth interfaces will be used   
 
 Building and Running:
 
