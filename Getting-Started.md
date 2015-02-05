@@ -55,18 +55,52 @@ You can always start learning by trying out a few examples under ~/examples/ dir
 ##Dependencies
 
 1.) ONOS
+
 2.) Mininet - Some driver functions rely on a modified version of Mininet. These functions are noted in the mininet driver file. To checkout this branch from your Mininet folder:
 
-    $ git remote add jhall11 https://github.com/jhall11/mininet.git
+    $ git remote add jhall11 [https://github.com/jhall11/mininet.git](https://github.com/jhall11/mininet.git)
 
     $ git fetch jhall11
 
     $ git checkout -b dynamic_topo remotes/jhall11/dynamic_topo
 
     $ git pull
+
 **Note:**You may need to run 'sudo make develop' if your mnexec.c file changed when switching branches.
 
-3.)
+3.) Install python packages configObj and pexpect (Note: pexpect 3.3 has a known bug. We recommend using version 3.2 for now). They can be installed as :
+
+    $ sudo pip install configObj
+
+    $ sudo pip install pexpect==3.2
+
+    $ sudo pip install numpy
+
+4.) STS - This can be installed by:
+
+    $ git clone [https://github.com/jhall11/sts.git](https://github.com/jhall11/sts.git)
+
+5.) Linc-OE - Some testcases use this to emulate optical devices
+
+    Requirements:
+
+        * Erlang R15B, R16B, R17 - if possible please use R17
+
+        * libpcap-dev package if eth interfaces will be used
+
+    Building and Running:
+
+    $ git clone [https://github.com/shivarammysore/LINC-Switch.git](https://github.com/shivarammysore/LINC-Switch.git) linc-oe
+
+    $ cd linc-oe
+
+    $ git checkout tags/oe-0.3
+
+    $ make rel
+
+
+
+
 
 
     
