@@ -1,4 +1,4 @@
-### This is just a short Git hub wiki for TestON. Please checkout our official [ONOS project wiki](https://wiki.onosproject.org/display/ONOS/ONOS+Wiki+Home) for more in depth information on [ONOS](https://wiki.onosproject.org/display/ONOS/ONOS+for+Newcomers) and [TestON](https://wiki.onosproject.org/display/ONOS/TestOn+Tutorial).
+### This is just a short Git hub wiki for TestON. Please checkout our official [ONOS project wiki](https://wiki.onosproject.org/display/ONOS/ONOS+Wiki+Home) for in depth information on [ONOS](https://wiki.onosproject.org/display/ONOS/ONOS+for+Newcomers) and [TestON](https://wiki.onosproject.org/display/ONOS/TestOn+Tutorial).
 
 ##  ONLabTest Wiki 
 
