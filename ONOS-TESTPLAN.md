@@ -1,5 +1,5 @@
 TestON for ONOS:
-Paxterra’s TestON is made out of a set of drivers that connect to various components. In our case, these Components will be ZK, Cassandra, ONOS, and mininet and can be pointed to either the same or different IP addresses. Test-ON manipulates these components through a set of ssh handles it creates using python’s pexpect.
+Paxterra’s TestON is made out of a set of drivers that connect to various components. In our case, these components ONOS, and mininet and can be pointed to either the same or different IP addresses. Test-ON manipulates these components through a set of ssh handles it creates using python’s pexpect.
         	The test structure is comprised of a set of different tests, each with a number of test-cases inside. These test-cases each return a pass/fail result and can stand alone in theory. However more complete tests can be created by running multiple test-cases in series, which will return a percentage pass/fail result of all the containing test-cases. There will be certain test-case combinations that make more sense then others, and they will be placed in a sensible order, but in the end it is up to the user to determine logical sequences that produce meaningful data.
  
 File Structure:
